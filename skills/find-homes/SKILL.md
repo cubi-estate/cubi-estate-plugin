@@ -5,7 +5,7 @@ description: Search Cubi Estate's listings of homes for sale or rent in Europe. 
 
 # Find homes with Cubi Estate
 
-Cubi Estate's connector searches live listings across 17 European countries, in English, Portuguese, Spanish, French, German or Dutch. Every tool is read-only.
+Cubi Estate's connector searches live listings across 20 European countries, in English, Portuguese, Spanish, French, German or Dutch. Every tool is read-only.
 
 ## Choose the tool
 
@@ -30,6 +30,6 @@ Cubi Estate's connector searches live listings across 17 European countries, in 
 
 ## Limits to respect
 
-- Coverage is the 17 countries the connector names. For anywhere else, say Cubi does not cover it rather than guessing.
+- Coverage is the countries the connector names (20 today). For anywhere else, say Cubi does not cover it rather than guessing.
 - Prices are asking prices from the listing sources, not valuations.
 - Cubi never returns an agent's phone number or email. To help the user get in touch, use the `contact-agent` skill.
