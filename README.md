@@ -1,8 +1,8 @@
 # Cubi Estate
 
-Search more than 2.5 million homes for sale and rent across 20 European countries, in any language, without leaving your conversation with Claude.
+Search more than 2.2 million homes for sale and rent across 17 European countries, in English, Portuguese, Spanish, French, German or Dutch, without leaving your conversation with Claude.
 
-Covered countries: Portugal, Spain, Italy, France, Germany, Belgium, Austria, Finland, Cyprus, Croatia, Slovakia, Malta, Greece, Czech Republic, Poland, Netherlands, Bulgaria, Estonia, Slovenia and the United Kingdom.
+Covered countries: Portugal, Spain, Italy, France, Germany, Belgium, Austria, Finland, Cyprus, Croatia, Slovakia, Malta, Greece, Czech Republic, Poland, Netherlands and Bulgaria.
 
 This plugin connects Claude to the [Cubi Estate](https://www.cubi.estate) connector and adds skills that teach Claude how to use it well: which search to run, how to show results with their original links, how to read an asking-price comparison honestly, and how to help you reach an agent without sharing anyone's contact details.
 
